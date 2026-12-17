@@ -13,7 +13,7 @@ A library for reading and writing Armored Core saves.
 This project requires the following libraries to be cloned alongside it.  
 Place them in the same top-level folder as this project.  
 ```
-git clone https://github.com/WarpZephyr/BinaryMemory.git  
+git clone https://github.com/WarpZephyr/Edoke.git  
 ```
 
 # Credits

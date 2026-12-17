@@ -55,14 +55,14 @@ namespace AcSaveFormats.ArmoredCore4
             Unk4 = 128;
             Unk5 = 16;
             Unk6 = 0x7024F7F0;
-            Regulation = "1.20"; // 16 bytes (including null terminator)
+            Regulation = "ver100"; // 16 bytes (including null terminator)
         }
 
         internal OptionsSettings(BinaryStreamReader br, bool xbox)
         {
             IsXbox360 = xbox;
 
-            if (xbox)
+            if (!xbox)
             {
                 ControlType = br.ReadByte();
             }
@@ -131,7 +131,7 @@ namespace AcSaveFormats.ArmoredCore4
 
         internal void Write(BinaryStreamWriter bw, bool xbox)
         {
-            if (xbox)
+            if (!xbox)
             {
                 bw.WriteByte(ControlType);
             }

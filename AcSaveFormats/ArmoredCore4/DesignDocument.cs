@@ -11,7 +11,7 @@ namespace AcSaveFormats.ArmoredCore4
 
         public const int ReservedDesignCount = 128;
         private const int FileSizeShiftJIS = 993284;
-        private const int FileSizeUTF16 = 1005572;
+        private const int FileSizePs3UTF16 = 1005572;
         private const int FileSizeXbox360UTF16 = 1005576;
 
         #endregion
@@ -77,7 +77,7 @@ namespace AcSaveFormats.ArmoredCore4
         public static DesignDocument Read(string path)
         {
             using var br = new BinaryStreamReader(path, true);
-            return new DesignDocument(br, br.Length >= FileSizeUTF16, br.Length == FileSizeXbox360UTF16);
+            return new DesignDocument(br, br.Length >= FileSizePs3UTF16, br.Length == FileSizeXbox360UTF16);
         }
 
         public static DesignDocument Read(string path, bool utf16, bool xbox)
@@ -89,7 +89,7 @@ namespace AcSaveFormats.ArmoredCore4
         public static DesignDocument Read(byte[] bytes)
         {
             using var br = new BinaryStreamReader(bytes, true);
-            return new DesignDocument(br, br.Length >= FileSizeUTF16, br.Length == FileSizeXbox360UTF16);
+            return new DesignDocument(br, br.Length >= FileSizePs3UTF16, br.Length == FileSizeXbox360UTF16);
         }
 
         public static DesignDocument Read(byte[] bytes, bool utf16, bool xbox)

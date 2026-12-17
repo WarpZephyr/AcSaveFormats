@@ -347,14 +347,14 @@ namespace AcSaveFormats.ArmoredCore4
             public byte QuickBoostSide { get; set; }
             public byte QuickBoostBack { get; set; }
             public byte OveredBoostThrust { get; set; }
+            public byte Mobility { get; set; }
+            public byte BrakingAbility { get; set; }
             public byte TurningAbility { get; set; }
+            public byte JumpingAbility { get; set; }
             public byte StabilityHead { get; set; }
-            public byte StabilityCore { get; set; }
-            public byte StabilityLegs { get; set; }
-            public byte Unk1C { get; set; }
-            public byte Unk1D { get; set; }
-            public byte Unk1E { get; set; }
-            public byte Unk1F { get; set; }
+            public byte StabilityImpact { get; set; }
+            public byte StabilityLanding { get; set; }
+            public byte StabilityFiring { get; set; }
 
             #endregion
 
@@ -391,14 +391,14 @@ namespace AcSaveFormats.ArmoredCore4
                 QuickBoostSide = br.ReadByte();
                 QuickBoostBack = br.ReadByte();
                 OveredBoostThrust = br.ReadByte();
+                Mobility = br.ReadByte();
+                BrakingAbility = br.ReadByte();
                 TurningAbility = br.ReadByte();
+                JumpingAbility = br.ReadByte();
                 StabilityHead = br.ReadByte();
-                StabilityCore = br.ReadByte();
-                StabilityLegs = br.ReadByte();
-                Unk1C = br.ReadByte();
-                Unk1D = br.ReadByte();
-                Unk1E = br.ReadByte();
-                Unk1F = br.ReadByte();
+                StabilityImpact = br.ReadByte();
+                StabilityLanding = br.ReadByte();
+                StabilityFiring = br.ReadByte();
             }
 
             #endregion
@@ -431,14 +431,14 @@ namespace AcSaveFormats.ArmoredCore4
                 bw.WriteByte(QuickBoostSide);
                 bw.WriteByte(QuickBoostBack);
                 bw.WriteByte(OveredBoostThrust);
+                bw.WriteByte(Mobility);
+                bw.WriteByte(BrakingAbility);
                 bw.WriteByte(TurningAbility);
+                bw.WriteByte(JumpingAbility);
                 bw.WriteByte(StabilityHead);
-                bw.WriteByte(StabilityCore);
-                bw.WriteByte(StabilityLegs);
-                bw.WriteByte(Unk1C);
-                bw.WriteByte(Unk1D);
-                bw.WriteByte(Unk1E);
-                bw.WriteByte(Unk1F);
+                bw.WriteByte(StabilityImpact);
+                bw.WriteByte(StabilityLanding);
+                bw.WriteByte(StabilityFiring);
             }
 
             #endregion
